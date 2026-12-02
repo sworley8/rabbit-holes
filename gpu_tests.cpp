@@ -173,8 +173,8 @@ static bool RunGpuLoad(UINT32 seconds)
 
 static DWORD WINAPI GpuLoadThread(LPVOID)
 {
-    wprintf(L"GPU load: running compute work for %u s (pid %lu)\n", (UINT32)Z_GPU_SECONDS, GetCurrentProcessId());
-    if (RunGpuLoad((UINT32)Z_GPU_SECONDS)) wprintf(L"GPU load: finished\n");
+    wprintf(L"GPU load: running compute work for %u s (pid %lu)\n", (UINT32)PROPER_USE_GPU_SECONDS, GetCurrentProcessId());
+    if (RunGpuLoad((UINT32)PROPER_USE_GPU_SECONDS)) wprintf(L"GPU load: finished\n");
     return 0;
 }
 
