@@ -1,4 +1,4 @@
-// random crypto tests, basic profiler, and some dsp functions
+// random crypto tests and some dsp related functions
 #include <windows.h>
 #include <iostream>
 #include <intrin.h>
